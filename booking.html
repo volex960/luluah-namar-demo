@@ -637,7 +637,7 @@ window.LN_DATA = {
         return;
       }
       var unit = state.units.filter(function (u) { return u.id === unitId; })[0];
-      var unitName = unit ? L(unit[state.lang] || unit.ar) : unitId;
+      var unitName = unit ? (unit[state.lang] || unit.ar).name : unitId;
       var nights = Math.round((new Date(cout) - new Date(cin)) / 86400000);
       var ref = "LN-" + String(Date.now()).slice(-6);
       var record = {
